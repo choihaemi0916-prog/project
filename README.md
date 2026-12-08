@@ -76,14 +76,86 @@
 
 ## 🛠 기술 스택
 
-| 구분 | 기술 |
-|---|---|
-| Backend | Java, Spring Boot, MyBatis |
-| Frontend | JSP, Vue 3, JavaScript, HTML, CSS |
-| Database | MySQL |
-| External API | 사용한 외부 API |
-| Infra | AWS (EC2, RDS) |
-| Tools | Git · GitHub, Figma, Notion |
+<!-- 프로젝트마다 실제로 쓴 기술만 남기고 지워 주세요 -->
+
+### Language
+<p>
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white">
+</p>
+
+### Backend
+<p>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white">
+  <img src="https://img.shields.io/badge/MyBatis-DC382D?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/JSP%20·%20JSTL-F89820?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white">
+  <img src="https://img.shields.io/badge/Lombok-BC4521?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/Gson%20·%20JSON-000000?style=for-the-badge&logo=json&logoColor=white">
+</p>
+
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/Vue.js%203-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
+  <img src="https://img.shields.io/badge/Ajax-5A29E4?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/Material%20Symbols-4285F4?style=for-the-badge&logo=google&logoColor=white">
+</p>
+
+### Database · Infra
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white">
+  <img src="https://img.shields.io/badge/AWS%20RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white">
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white">
+</p>
+
+### External API · AI
+<p>
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
+  <img src="https://img.shields.io/badge/PortOne%20결제%20·%20본인인증-1A1A1A?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/Kakao%20Map%20·%20Login-FFCD00?style=for-the-badge&logo=kakao&logoColor=black">
+  <img src="https://img.shields.io/badge/도로명주소%20API-00A0E9?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/Open--Meteo-FF8C00?style=for-the-badge&logoColor=white">
+</p>
+
+### Tools · Collaboration
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Spring%20Tool%20Suite-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logoColor=white">
+  <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white">
+  <img src="https://img.shields.io/badge/Claude%20·%20AI%20활용-D97757?style=for-the-badge&logo=claude&logoColor=white">
+</p>
+
+### 📊 Skill Level
+<!-- 숫자는 본인 기준으로 고쳐 주세요. 막대는 ■ 1개 = 10% -->
+
+| 분야 | 기술 | 숙련도 |
+|---|---|---|
+| Backend | Java | `■■■■■■■□□□` 70% |
+| | Spring Boot | `■■■■■■■□□□` 70% |
+| | MyBatis · SQL | `■■■■■■■■□□` 75% |
+| | JSP · JSTL | `■■■■■■■■□□` 75% |
+| Frontend | HTML · CSS | `■■■■■■■■■□` 85% |
+| | JavaScript | `■■■■■■■□□□` 70% |
+| | Vue.js 3 | `■■■■■■■□□□` 65% |
+| | jQuery · Ajax | `■■■■■■■□□□` 70% |
+| Database | MySQL | `■■■■■■■■□□` 75% |
+| | Oracle | `■■■■■■□□□□` 60% |
+| API · AI | 외부 API 연동 (결제 · 지도 · 인증) | `■■■■■■■□□□` 70% |
+| | Gemini API · RAG 설계 | `■■■■■■■□□□` 65% |
+| Tools | Git · GitHub | `■■■■■■□□□□` 60% |
+| | Figma · Photoshop (GTQ 1급) | `■■■■■■■■□□` 80% |
+| 협업 | 문서화 (회의록 · 설계서 · 명세서) | `■■■■■■■■■□` 90% |
 
 <br>
 
