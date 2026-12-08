@@ -1,3 +1,8 @@
+<!-- 상단 물결 배너 : text= 뒤에 프로젝트 이름, desc= 뒤에 한 줄 소개를 적어 주세요 (띄어쓰기는 %20) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D9D2F7,50:C9EBDD,100:FFDCCF&height=230&section=header&text=Project%20Name&fontSize=56&fontColor=2F2B3A&fontAlignY=38&desc=프로젝트를%20한%20줄로%20소개해%20주세요&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="header">
+</p>
+
 # 📌 프로젝트 이름
 
 > **프로젝트를 한 줄로 소개하는 문장을 적어 주세요**
@@ -220,3 +225,8 @@ project/
 | 📧 jun_hyuk2335@naver.com |
 | 🌐 [포트폴리오](https://choihyemee0916.dothome.co.kr/profile.html) |
 | 💻 [GitHub](https://github.com/아이디) |
+
+<!-- 하단 물결 -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFDCCF,50:C9EBDD,100:D9D2F7&height=120&section=footer" width="100%" alt="footer">
+</p>
